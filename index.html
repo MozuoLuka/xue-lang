@@ -9,14 +9,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-base: #16060f;
-      --pink-main: #f472b6;
-      --pink-light: #fbcfe8;
-      --pink-deep: #be185d;
-      --text-main: #fff5f9;
-      --text-sub: #f0bdd5;
-      --glass: rgba(48, 12, 32, 0.58);
-      --glass-border: rgba(249, 168, 212, 0.32);
+      --bg-base: #040d1a;
+      --blue-main: #38bdf8;
+      --blue-light: #bae6fd;
+      --blue-deep: #0284c7;
+      --text-main: #f0f9ff;
+      --text-sub: #bae6fd;
+      --glass: rgba(12, 34, 62, 0.58);
+      --glass-border: rgba(125, 211, 252, 0.32);
     }
 
     * {
@@ -35,21 +35,21 @@
       color: var(--text-main);
     }
 
-    /* Flowing pink background behind phone frame & full screen */
+    /* Flowing blue background behind phone frame & full screen */
     .bg-flow {
       position: fixed;
       inset: 0;
       z-index: -2;
       background:
-        radial-gradient(circle at 18% 20%, rgba(236, 72, 153, 0.42), transparent 48%),
-        radial-gradient(circle at 82% 75%, rgba(244, 114, 182, 0.38), transparent 50%),
-        linear-gradient(135deg, #1b0713 0%, #3b0f28 38%, #220918 68%, #4d1333 100%);
+        radial-gradient(circle at 18% 20%, rgba(14, 165, 233, 0.42), transparent 48%),
+        radial-gradient(circle at 82% 75%, rgba(56, 189, 248, 0.36), transparent 50%),
+        linear-gradient(135deg, #061326 0%, #0c2a4d 38%, #07182e 68%, #0d3b66 100%);
       background-size: 180% 180%;
-      animation: pinkFlow 16s ease-in-out infinite alternate;
+      animation: blueFlow 16s ease-in-out infinite alternate;
       transition: filter 0.8s ease;
     }
 
-    @keyframes pinkFlow {
+    @keyframes blueFlow {
       0% { background-position: 0% 20%; }
       50% { background-position: 100% 70%; }
       100% { background-position: 30% 100%; }
@@ -79,16 +79,16 @@
       border-radius: 44px;
       overflow: hidden;
       background:
-        radial-gradient(circle at 20% 15%, rgba(244, 114, 182, 0.36), transparent 52%),
-        radial-gradient(circle at 85% 85%, rgba(219, 39, 119, 0.36), transparent 55%),
-        linear-gradient(160deg, #210917 0%, #3f102b 45%, #16060f 100%);
+        radial-gradient(circle at 20% 15%, rgba(56, 189, 248, 0.34), transparent 52%),
+        radial-gradient(circle at 85% 85%, rgba(2, 132, 199, 0.38), transparent 55%),
+        linear-gradient(160deg, #071a33 0%, #0c315c 45%, #040d1a 100%);
       background-size: 170% 170%;
-      animation: pinkFlow 14s ease-in-out infinite alternate;
-      border: 8px solid #2b0d1f;
+      animation: blueFlow 14s ease-in-out infinite alternate;
+      border: 8px solid #0b223d;
       box-shadow:
-        0 0 0 1px rgba(249, 168, 212, 0.32),
-        0 30px 80px rgba(0, 0, 0, 0.72),
-        0 0 50px rgba(236, 72, 153, 0.3);
+        0 0 0 1px rgba(125, 211, 252, 0.34),
+        0 30px 80px rgba(0, 0, 0, 0.75),
+        0 0 50px rgba(14, 165, 233, 0.28);
       display: flex;
       flex-direction: column;
       transition:
@@ -127,29 +127,29 @@
       font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.02em;
-      color: rgba(255, 245, 249, 0.94);
+      color: rgba(240, 249, 255, 0.94);
     }
 
     .dynamic-island {
       width: 96px;
       height: 24px;
-      background: rgba(18, 4, 12, 0.92);
+      background: rgba(4, 13, 26, 0.92);
       border-radius: 999px;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
       font-size: 0.68rem;
-      color: #fbcfe8;
-      border: 1px solid rgba(249, 168, 212, 0.2);
+      color: #bae6fd;
+      border: 1px solid rgba(125, 211, 252, 0.24);
     }
 
     .island-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: #f472b6;
-      box-shadow: 0 0 8px #f472b6;
+      background: #38bdf8;
+      box-shadow: 0 0 8px #38bdf8;
       animation: pulse 2s infinite;
     }
 
@@ -203,11 +203,11 @@
       gap: 6px;
       padding: 5px 14px;
       border-radius: 999px;
-      background: rgba(236, 72, 153, 0.24);
-      border: 1px solid rgba(249, 168, 212, 0.42);
+      background: rgba(14, 165, 233, 0.24);
+      border: 1px solid rgba(125, 211, 252, 0.44);
       font-size: 0.75rem;
       font-weight: 700;
-      color: #fce7f3;
+      color: #e0f2fe;
       margin-bottom: 14px;
     }
 
@@ -215,7 +215,7 @@
       font-size: 2.8rem;
       font-weight: 900;
       line-height: 1.15;
-      background: linear-gradient(135deg, #fff 10%, #fce7f3 55%, #f472b6 100%);
+      background: linear-gradient(135deg, #fff 10%, #e0f2fe 55%, #38bdf8 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -245,9 +245,9 @@
       justify-content: space-between;
       padding: 16px 20px;
       border-radius: 20px;
-      background: rgba(58, 16, 40, 0.68);
-      border: 1px solid rgba(249, 168, 212, 0.3);
-      color: #fff5f9;
+      background: rgba(12, 38, 68, 0.68);
+      border: 1px solid rgba(125, 211, 252, 0.3);
+      color: #f0f9ff;
       font-family: inherit;
       cursor: pointer;
       backdrop-filter: blur(16px);
@@ -256,8 +256,8 @@
 
     .lang-option:hover,
     .lang-option:active {
-      background: linear-gradient(135deg, rgba(236, 72, 153, 0.48), rgba(190, 24, 93, 0.55));
-      border-color: rgba(252, 231, 243, 0.65);
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.48), rgba(2, 132, 199, 0.58));
+      border-color: rgba(224, 242, 254, 0.72);
       transform: translateY(-2px);
     }
 
@@ -280,7 +280,7 @@
 
     .lang-arrow {
       font-size: 1.2rem;
-      color: #fbcfe8;
+      color: #bae6fd;
     }
 
     /* 2. Fullscreen Mobile Desktop Home Screen */
@@ -309,13 +309,13 @@
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.05;
-      color: #fff5f9;
-      text-shadow: 0 8px 28px rgba(236, 72, 153, 0.45);
+      color: #f0f9ff;
+      text-shadow: 0 8px 28px rgba(14, 165, 233, 0.45);
     }
 
     .home-date {
       font-size: 0.86rem;
-      color: #fce7f3;
+      color: #e0f2fe;
       margin-top: 4px;
       font-weight: 500;
     }
@@ -328,12 +328,12 @@
       padding: 4px 12px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(249, 168, 212, 0.34);
+      border: 1px solid rgba(125, 211, 252, 0.36);
       font-size: 0.76rem;
-      color: #fdf2f8;
+      color: #f0f9ff;
     }
 
-    /* App Icon Grid (3 columns on desktop/wide or balanced 3+2) */
+    /* App Icon Grid */
     .app-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -351,7 +351,7 @@
       align-items: center;
       gap: 8px;
       text-decoration: none;
-      color: #fff5f9;
+      color: #f0f9ff;
       background: none;
       border: none;
       font-family: inherit;
@@ -371,7 +371,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.3);
       position: relative;
       overflow: hidden;
     }
@@ -382,18 +382,18 @@
     }
 
     .icon-yt {
-      background: linear-gradient(145deg, #f472b6, #db2777);
+      background: linear-gradient(145deg, #38bdf8, #0284c7);
       color: #ffffff;
     }
 
     .icon-x {
-      background: linear-gradient(145deg, #3b1028, #1a0712);
-      border: 1px solid rgba(249, 168, 212, 0.38);
+      background: linear-gradient(145deg, #0f294a, #061326);
+      border: 1px solid rgba(125, 211, 252, 0.42);
       color: #ffffff;
     }
 
     .icon-xhs {
-      background: linear-gradient(145deg, #fb7185, #e11d48);
+      background: linear-gradient(145deg, #60a5fa, #2563eb);
       color: #ffffff;
       font-weight: 900;
       font-size: 0.92rem;
@@ -401,15 +401,15 @@
     }
 
     .icon-voicebank {
-      background: linear-gradient(145deg, #ec4899, #9d174d);
-      border: 1px solid rgba(252, 231, 243, 0.48);
-      color: #fff5f9;
+      background: linear-gradient(145deg, #0ea5e9, #0369a1);
+      border: 1px solid rgba(224, 242, 254, 0.5);
+      color: #f0f9ff;
     }
 
     /* Folder Icon for Gallery */
     .icon-folder {
-      background: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(252, 231, 243, 0.42);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(186, 230, 253, 0.44);
       backdrop-filter: blur(14px);
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -420,7 +420,7 @@
 
     .folder-mini {
       border-radius: 5px;
-      background: linear-gradient(135deg, #f9a8d4, #be185d);
+      background: linear-gradient(135deg, #7dd3fc, #0369a1);
       font-size: 0.56rem;
       font-weight: 800;
       color: #fff;
@@ -433,8 +433,8 @@
     }
 
     .folder-mini.m-count {
-      background: rgba(0, 0, 0, 0.4);
-      color: #fce7f3;
+      background: rgba(0, 0, 0, 0.42);
+      color: #e0f2fe;
     }
 
     .app-label {
@@ -450,8 +450,8 @@
       margin-top: auto;
       padding: 12px 16px;
       border-radius: 26px;
-      background: rgba(45, 10, 30, 0.65);
-      border: 1px solid rgba(249, 168, 212, 0.3);
+      background: rgba(8, 28, 52, 0.68);
+      border: 1px solid rgba(125, 211, 252, 0.3);
       backdrop-filter: blur(20px);
       display: flex;
       align-items: center;
@@ -463,9 +463,9 @@
       width: 48px;
       height: 48px;
       border-radius: 14px;
-      border: 1px solid rgba(249, 168, 212, 0.32);
-      background: rgba(255, 255, 255, 0.1);
-      color: #fff5f9;
+      border: 1px solid rgba(125, 211, 252, 0.32);
+      background: rgba(255, 255, 255, 0.09);
+      color: #f0f9ff;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -475,19 +475,19 @@
     }
 
     .dock-btn:hover {
-      background: rgba(236, 72, 153, 0.35);
+      background: rgba(14, 165, 233, 0.36);
       transform: translateY(-2px);
     }
 
     .dock-btn.power-btn {
-      color: #fda4af;
-      border-color: rgba(251, 113, 133, 0.45);
-      background: rgba(225, 29, 72, 0.2);
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.48);
+      background: rgba(2, 132, 199, 0.24);
     }
 
     .dock-btn.power-btn:hover {
-      background: rgba(225, 29, 72, 0.5);
-      border-color: rgba(254, 205, 211, 0.8);
+      background: rgba(2, 132, 199, 0.58);
+      border-color: rgba(224, 242, 254, 0.85);
       color: #fff;
     }
 
@@ -495,7 +495,7 @@
       width: 126px;
       height: 5px;
       border-radius: 999px;
-      background: rgba(255, 245, 249, 0.42);
+      background: rgba(240, 249, 255, 0.42);
       margin: 14px auto 0;
     }
 
@@ -504,7 +504,7 @@
       position: fixed;
       inset: 0;
       z-index: 60;
-      background: rgba(18, 4, 12, 0.82);
+      background: rgba(4, 13, 26, 0.84);
       backdrop-filter: blur(14px);
       display: none;
       align-items: center;
@@ -525,9 +525,9 @@
       max-height: 86vh;
       border-radius: 26px;
       overflow: hidden;
-      background: linear-gradient(160deg, #2a0a1d 0%, #190510 100%);
-      border: 1px solid rgba(249, 168, 212, 0.46);
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85), 0 0 40px rgba(236, 72, 153, 0.28);
+      background: linear-gradient(160deg, #0b2442 0%, #051121 100%);
+      border: 1px solid rgba(125, 211, 252, 0.46);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85), 0 0 40px rgba(14, 165, 233, 0.26);
       display: flex;
       flex-direction: column;
       transform: scale(0.92) translateY(16px);
@@ -540,8 +540,8 @@
 
     .vb-header {
       padding: 16px 20px;
-      background: rgba(236, 72, 153, 0.16);
-      border-bottom: 1px solid rgba(249, 168, 212, 0.25);
+      background: rgba(14, 165, 233, 0.16);
+      border-bottom: 1px solid rgba(125, 211, 252, 0.25);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -551,7 +551,7 @@
       font-size: 1.05rem;
       font-weight: 800;
       letter-spacing: 0.04em;
-      color: #fff5f9;
+      color: #f0f9ff;
     }
 
     .vb-close {
@@ -559,8 +559,8 @@
       height: 32px;
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(249, 168, 212, 0.35);
-      color: #fff5f9;
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #f0f9ff;
       font-size: 0.95rem;
       cursor: pointer;
       display: flex;
@@ -569,7 +569,7 @@
     }
 
     .vb-close:hover {
-      background: #db2777;
+      background: #0284c7;
     }
 
     .vb-body {
@@ -585,13 +585,13 @@
     }
 
     .vb-body::-webkit-scrollbar-thumb {
-      background: rgba(244, 114, 182, 0.45);
+      background: rgba(56, 189, 248, 0.45);
       border-radius: 999px;
     }
 
     .vb-card {
       background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(249, 168, 212, 0.24);
+      border: 1px solid rgba(125, 211, 252, 0.24);
       border-radius: 18px;
       padding: 14px 16px;
       display: flex;
@@ -615,7 +615,7 @@
     .vb-name {
       font-size: 1.05rem;
       font-weight: 800;
-      color: #fce7f3;
+      color: #e0f2fe;
       line-height: 1.3;
     }
 
@@ -630,8 +630,8 @@
       border-radius: 14px;
       overflow: hidden;
       flex-shrink: 0;
-      border: 1px solid rgba(249, 168, 212, 0.42);
-      background: linear-gradient(135deg, rgba(244, 114, 182, 0.35), rgba(157, 23, 77, 0.45));
+      border: 1px solid rgba(125, 211, 252, 0.44);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.35), rgba(3, 105, 161, 0.45));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -648,7 +648,7 @@
     .vb-thumb-fallback {
       font-size: 0.72rem;
       font-weight: 700;
-      color: #fbcfe8;
+      color: #bae6fd;
       text-align: center;
       padding: 4px;
     }
@@ -660,9 +660,32 @@
       gap: 4px;
       font-size: 0.84rem;
       line-height: 1.5;
-      color: rgba(255, 245, 249, 0.92);
-      border-top: 1px dashed rgba(249, 168, 212, 0.22);
+      color: rgba(240, 249, 255, 0.92);
+      border-top: 1px dashed rgba(125, 211, 252, 0.24);
       padding-top: 9px;
+    }
+
+    .vb-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 2px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.34), rgba(2, 132, 199, 0.48));
+      border: 1px solid rgba(125, 211, 252, 0.48);
+      color: #f0f9ff;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .vb-link-btn:hover {
+      background: linear-gradient(135deg, #0ea5e9, #0369a1);
+      border-color: #e0f2fe;
+      transform: translateY(-1px);
     }
 
     /* 4. Ad-style Popup Modal for Gallery */
@@ -670,7 +693,7 @@
       position: fixed;
       inset: 0;
       z-index: 70;
-      background: rgba(20, 4, 14, 0.8);
+      background: rgba(4, 13, 26, 0.84);
       backdrop-filter: blur(12px);
       display: none;
       align-items: center;
@@ -691,9 +714,9 @@
       max-width: 380px;
       border-radius: 26px;
       overflow: hidden;
-      background: #240819;
-      border: 1px solid rgba(249, 168, 212, 0.48);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.82), 0 0 36px rgba(236, 72, 153, 0.35);
+      background: #071930;
+      border: 1px solid rgba(125, 211, 252, 0.48);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.82), 0 0 36px rgba(14, 165, 233, 0.32);
       transform: scale(0.88) translateY(18px);
       transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -716,11 +739,11 @@
     .ad-badge {
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(24, 6, 16, 0.72);
-      border: 1px solid rgba(249, 168, 212, 0.45);
+      background: rgba(6, 19, 38, 0.78);
+      border: 1px solid rgba(125, 211, 252, 0.45);
       font-size: 0.72rem;
       font-weight: 700;
-      color: #fce7f3;
+      color: #e0f2fe;
       letter-spacing: 0.04em;
     }
 
@@ -728,7 +751,7 @@
       width: 32px;
       height: 32px;
       border-radius: 50%;
-      background: rgba(24, 6, 16, 0.76);
+      background: rgba(6, 19, 38, 0.8);
       border: 1px solid rgba(255, 255, 255, 0.3);
       color: #ffffff;
       font-size: 0.95rem;
@@ -739,14 +762,14 @@
     }
 
     .ad-close:hover {
-      background: #db2777;
+      background: #0284c7;
     }
 
     .ad-stage {
       position: relative;
       width: 100%;
       aspect-ratio: 3 / 4;
-      background: linear-gradient(145deg, #3f102b, #1a0612);
+      background: linear-gradient(145deg, #0c2e54, #051326);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -771,15 +794,15 @@
       text-align: center;
       gap: 10px;
       background:
-        radial-gradient(circle at 30% 30%, rgba(244, 114, 182, 0.38), transparent 60%),
-        linear-gradient(155deg, #3b0f28, #16060f);
+        radial-gradient(circle at 30% 30%, rgba(56, 189, 248, 0.36), transparent 60%),
+        linear-gradient(155deg, #0c2a4d, #040d1a);
     }
 
     .ad-fallback-name {
       font-size: 3rem;
       font-weight: 900;
       letter-spacing: 0.04em;
-      background: linear-gradient(135deg, #fff, #f472b6);
+      background: linear-gradient(135deg, #fff, #38bdf8);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -787,7 +810,7 @@
 
     .ad-fallback-hint {
       font-size: 0.82rem;
-      color: #fce7f3;
+      color: #e0f2fe;
       max-width: 240px;
       line-height: 1.5;
     }
@@ -797,16 +820,16 @@
       align-items: center;
       justify-content: space-between;
       padding: 12px 16px;
-      background: #1f0715;
-      border-top: 1px solid rgba(249, 168, 212, 0.22);
+      background: #061529;
+      border-top: 1px solid rgba(125, 211, 252, 0.22);
     }
 
     .ad-nav-btn {
       padding: 7px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(249, 168, 212, 0.4);
-      background: rgba(236, 72, 153, 0.22);
-      color: #fff5f9;
+      border: 1px solid rgba(125, 211, 252, 0.42);
+      background: rgba(14, 165, 233, 0.24);
+      color: #f0f9ff;
       font-family: inherit;
       font-size: 0.8rem;
       font-weight: 700;
@@ -814,7 +837,7 @@
     }
 
     .ad-nav-btn:hover {
-      background: #db2777;
+      background: #0284c7;
     }
 
     .ad-dots {
@@ -835,7 +858,7 @@
     .ad-dot.active {
       width: 18px;
       border-radius: 999px;
-      background: #f472b6;
+      background: #38bdf8;
     }
 
     /* 5. Power Off Black Screen / Loop Prompt */
@@ -879,8 +902,8 @@
       font-size: clamp(1.55rem, 6vw, 2.3rem);
       font-weight: 800;
       letter-spacing: 0.12em;
-      color: #fff5f9;
-      text-shadow: 0 0 24px rgba(244, 114, 182, 0.45);
+      color: #f0f9ff;
+      text-shadow: 0 0 24px rgba(56, 189, 248, 0.48);
     }
 
     .power-choices {
@@ -894,9 +917,9 @@
       min-width: 120px;
       padding: 13px 26px;
       border-radius: 999px;
-      border: 1px solid rgba(249, 168, 212, 0.45);
+      border: 1px solid rgba(125, 211, 252, 0.45);
       background: rgba(255, 255, 255, 0.06);
-      color: #fce7f3;
+      color: #e0f2fe;
       font-family: inherit;
       font-size: 1rem;
       font-weight: 700;
@@ -907,11 +930,11 @@
 
     .power-choice-btn:hover,
     .power-choice-btn:active {
-      background: linear-gradient(135deg, #ec4899, #be185d);
-      border-color: #fbcfe8;
+      background: linear-gradient(135deg, #0ea5e9, #0369a1);
+      border-color: #bae6fd;
       color: #ffffff;
       transform: translateY(-2px);
-      box-shadow: 0 0 24px rgba(236, 72, 153, 0.55);
+      box-shadow: 0 0 24px rgba(14, 165, 233, 0.55);
     }
   </style>
 </head>
@@ -938,7 +961,7 @@
         <div class="hello-stack">
           <div class="brand-badge">雪狼ut · Welcome</div>
           <div class="hello-main" id="helloCycle">你好</div>
-          <p class="hello-sub">こんにちは · Hello · 选择你的语言</p>
+          <p class="hello-sub">こんにちは · Hello · 选择你的语言 / 言語を選択 / Choose language</p>
         </div>
 
         <div class="lang-list">
@@ -1000,7 +1023,7 @@
 
             <!-- Xiaohongshu -->
             <a class="app-item" href="https://xhslink.com/o/86txhqBIng1" target="_blank" rel="noopener noreferrer">
-              <div class="app-icon icon-xhs" aria-hidden="true">小红书</div>
+              <div class="app-icon icon-xhs" aria-hidden="true" id="iconXhsText">小红书</div>
               <span class="app-label" id="labelXhs">小红书</span>
             </a>
 
@@ -1031,10 +1054,10 @@
           <!-- Bottom Dock -->
           <div>
             <div class="dock">
-              <button type="button" class="dock-btn" onclick="backToLang()" title="切换语言 / Back to Phone">🌐</button>
-              <button type="button" class="dock-btn" onclick="openVoicebankModal()" title="音源情报">🎵</button>
-              <button type="button" class="dock-btn" onclick="openGalleryAd(0)" title="图片集">🖼️</button>
-              <button type="button" class="dock-btn power-btn" onclick="powerOff()" title="关机 / Power Off" aria-label="关机">
+              <button type="button" class="dock-btn" id="dockLang" onclick="backToLang()" title="切换语言">🌐</button>
+              <button type="button" class="dock-btn" id="dockVb" onclick="openVoicebankModal()" title="音源情报">🎵</button>
+              <button type="button" class="dock-btn" id="dockGallery" onclick="openGalleryAd(0)" title="图片集">🖼️</button>
+              <button type="button" class="dock-btn power-btn" id="dockPower" onclick="powerOff()" title="关机" aria-label="关机">
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M12 2v10"></path>
                   <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
@@ -1050,71 +1073,12 @@
 
   <!-- Voicebank Info Modal (音源情报) -->
   <div class="vb-overlay" id="vbOverlay" onclick="handleVbBackdrop(event)">
-    <div class="vb-modal" role="dialog" aria-modal="true" aria-label="音源情報">
+    <div class="vb-modal" role="dialog" aria-modal="true" aria-label="Voicebank Info">
       <div class="vb-header">
-        <span class="vb-title">【音源情報】</span>
+        <span class="vb-title" id="vbTitle">【音源情报】</span>
         <button type="button" class="vb-close" onclick="closeVoicebankModal()" aria-label="Close">✕</button>
       </div>
-      <div class="vb-body">
-        <!-- 葉切きり (p3.png) -->
-        <article class="vb-card">
-          <div class="vb-card-head">
-            <div class="vb-name-wrap">
-              <div class="vb-name">■ 葉切きり</div>
-              <div class="vb-reading">（はぎり きり / Hagiri Kiri）</div>
-            </div>
-            <div class="vb-thumb" onclick="openGalleryAd(2)" title="点击放大查看 p3.png">
-              <img src="p3.png" alt="葉切きり" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <span class="vb-thumb-fallback" style="display:none;">p3.png</span>
-            </div>
-          </div>
-          <ul class="vb-meta">
-            <li>制作者・管理人：雪狼</li>
-            <li>種別：UTAU 音源</li>
-            <li>属性：無生物音源</li>
-            <li>備考：個人制作非公式音源、非商用推奨</li>
-          </ul>
-        </article>
-
-        <!-- 彩蘿かべ (p2.pnz / p2.png) -->
-        <article class="vb-card">
-          <div class="vb-card-head">
-            <div class="vb-name-wrap">
-              <div class="vb-name">■ 彩蘿かべ</div>
-              <div class="vb-reading">（さいら かべ / Saira Kabe）</div>
-            </div>
-            <div class="vb-thumb" onclick="openGalleryAd(1)" title="点击放大查看 p2.pnz / p2.png">
-              <img src="p2.pnz" alt="彩蘿かべ" onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='p2.png';}else{this.style.display='none'; this.nextElementSibling.style.display='block';}" />
-              <span class="vb-thumb-fallback" style="display:none;">p2.pnz</span>
-            </div>
-          </div>
-          <ul class="vb-meta">
-            <li>制作者・管理人：雪狼</li>
-            <li>種別：UTAU 音源</li>
-            <li>備考：個人制作非公式音源、非商用推奨</li>
-          </ul>
-        </article>
-
-        <!-- 雪狼ユツ (p1.png) -->
-        <article class="vb-card">
-          <div class="vb-card-head">
-            <div class="vb-name-wrap">
-              <div class="vb-name">■ 雪狼ユツ</div>
-              <div class="vb-reading">（ゆきおおかみ ゆつ / Yukiookami Yutsu）</div>
-            </div>
-            <div class="vb-thumb" onclick="openGalleryAd(0)" title="点击放大查看 p1.png">
-              <img src="p1.png" alt="雪狼ユツ" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-              <span class="vb-thumb-fallback" style="display:none;">p1.png</span>
-            </div>
-          </div>
-          <ul class="vb-meta">
-            <li>制作者・管理人：雪狼</li>
-            <li>種別：UTAU 音源</li>
-            <li>属性：無生物音源</li>
-            <li>備考：個人制作非公式音源、非商用</li>
-          </ul>
-        </article>
-      </div>
+      <div class="vb-body" id="vbBody"></div>
     </div>
   </div>
 
@@ -1130,7 +1094,7 @@
         <div class="ad-fallback" id="adFallback">
           <div class="ad-fallback-name" id="adFallbackName">p1</div>
           <div class="ad-fallback-hint" id="adFallbackHint">
-            将你的图片命名为 <strong>p1.png</strong> 放在与 index.html 同一目录下即可自动显示
+            将你的图片命名为 <strong>p1.png</strong> 放在与 index.html 同目录下即可自动显示
           </div>
         </div>
       </div>
@@ -1149,10 +1113,10 @@
   <!-- Power Off Black Screen -->
   <div class="power-overlay" id="powerOverlay" role="dialog" aria-modal="true" aria-label="System Restart">
     <div class="power-content">
-      <div class="power-text">你应该再来一遍</div>
+      <div class="power-text" id="powerText">你应该再来一遍</div>
       <div class="power-choices">
-        <button type="button" class="power-choice-btn" onclick="restartFromBeginning()">1. 是</button>
-        <button type="button" class="power-choice-btn" onclick="restartFromBeginning()">2. yes</button>
+        <button type="button" class="power-choice-btn" id="powerChoice1" onclick="restartFromBeginning()">1. 是</button>
+        <button type="button" class="power-choice-btn" id="powerChoice2" onclick="restartFromBeginning()">2. yes</button>
       </div>
     </div>
   </div>
@@ -1162,29 +1126,194 @@
       zh: {
         greeting: '你好 · 雪狼ut',
         xhs: '小红书',
+        xhsIcon: '小红书',
         voicebank: '音源情报',
         gallery: '图片集',
+        vbTitle: '【音源情报】',
+        introBtn: '音源介绍链接 ↗',
+        thumbTitle: (file) => `点击放大查看 ${file}`,
         prev: '← 上一张',
         next: '下一张 →',
-        hint: (name) => `将你的图片命名为 <strong>${name}.png</strong> 放在与 index.html 同目录下即可自动显示`
+        dockLang: '切换语言',
+        dockVb: '音源情报',
+        dockGallery: '图片集',
+        dockPower: '关机',
+        powerText: '你应该再来一遍',
+        powerChoice1: '1. 是',
+        powerChoice2: '2. yes',
+        hint: (name) => `将你的图片命名为 <strong>${name}.png</strong> 放在与 index.html 同目录下即可自动显示`,
+        voicebanks: [
+          {
+            name: '■ 葉切きり',
+            reading: '（はぎり きり / Hagiri Kiri）',
+            img: 'p3.png',
+            fallback: 'p3.png',
+            galleryIdx: 2,
+            link: 'https://xhslink.com/o/5CXQNlFsOZQ',
+            meta: [
+              '制作者・管理员：雪狼',
+              '类别：UTAU 音源',
+              '属性：无生物音源',
+              '备注：个人制作非官方音源，推荐非商用'
+            ]
+          },
+          {
+            name: '■ 彩蘿かべ',
+            reading: '（さいら かべ / Saira Kabe）',
+            img: 'p2.pnz',
+            imgAlt: 'p2.png',
+            fallback: 'p2.pnz',
+            galleryIdx: 1,
+            link: 'https://xhslink.com/o/4lgWXfXnRWr',
+            meta: [
+              '制作者・管理员：雪狼',
+              '类别：UTAU 音源',
+              '备注：个人制作非官方音源，推荐非商用'
+            ]
+          },
+          {
+            name: '■ 雪狼ユツ',
+            reading: '（ゆきおおかみ ゆつ / Yukiookami Yutsu）',
+            img: 'p1.png',
+            fallback: 'p1.png',
+            galleryIdx: 0,
+            link: 'https://xhslink.com/o/743estLg3E',
+            meta: [
+              '制作者・管理员：雪狼',
+              '类别：UTAU 音源',
+              '属性：无生物音源',
+              '备注：个人制作非官方音源，非商用'
+            ]
+          }
+        ]
       },
       ja: {
         greeting: 'こんにちは · 雪狼ut',
         xhs: '小紅書',
+        xhsIcon: '小紅書',
         voicebank: '音源情報',
         gallery: '画像フォルダ',
+        vbTitle: '【音源情報】',
+        introBtn: '音源紹介リンク ↗',
+        thumbTitle: (file) => `クリックして拡大 (${file})`,
         prev: '← 前へ',
         next: '次へ →',
-        hint: (name) => `<strong>${name}.png</strong> を index.html と同じフォルダに配置すると自動表示されます`
+        dockLang: '言語を変更',
+        dockVb: '音源情報',
+        dockGallery: '画像フォルダ',
+        dockPower: '電源オフ',
+        powerText: 'もう一度やり直してください',
+        powerChoice1: '1. はい',
+        powerChoice2: '2. yes',
+        hint: (name) => `<strong>${name}.png</strong> を index.html と同じフォルダに配置すると自動表示されます`,
+        voicebanks: [
+          {
+            name: '■ 葉切きり',
+            reading: '（はぎり きり / Hagiri Kiri）',
+            img: 'p3.png',
+            fallback: 'p3.png',
+            galleryIdx: 2,
+            link: 'https://xhslink.com/o/5CXQNlFsOZQ',
+            meta: [
+              '制作者・管理人：雪狼',
+              '種別：UTAU 音源',
+              '属性：無生物音源',
+              '備考：個人制作非公式音源、非商用推奨'
+            ]
+          },
+          {
+            name: '■ 彩蘿かべ',
+            reading: '（さいら かべ / Saira Kabe）',
+            img: 'p2.pnz',
+            imgAlt: 'p2.png',
+            fallback: 'p2.pnz',
+            galleryIdx: 1,
+            link: 'https://xhslink.com/o/4lgWXfXnRWr',
+            meta: [
+              '制作者・管理人：雪狼',
+              '種別：UTAU 音源',
+              '備考：個人制作非公式音源、非商用推奨'
+            ]
+          },
+          {
+            name: '■ 雪狼ユツ',
+            reading: '（ゆきおおかみ ゆつ / Yukiookami Yutsu）',
+            img: 'p1.png',
+            fallback: 'p1.png',
+            galleryIdx: 0,
+            link: 'https://xhslink.com/o/743estLg3E',
+            meta: [
+              '制作者・管理人：雪狼',
+              '種別：UTAU 音源',
+              '属性：無生物音源',
+              '備考：個人制作非公式音源、非商用'
+            ]
+          }
+        ]
       },
       en: {
         greeting: 'Hello · 雪狼ut',
         xhs: 'RED',
+        xhsIcon: 'RED',
         voicebank: 'Voicebanks',
         gallery: 'Gallery',
+        vbTitle: '[Voicebank Info]',
+        introBtn: 'Voicebank Intro Link ↗',
+        thumbTitle: (file) => `Click to enlarge (${file})`,
         prev: '← Prev',
         next: 'Next →',
-        hint: (name) => `Place <strong>${name}.png</strong> in the same folder as index.html to display it here`
+        dockLang: 'Language',
+        dockVb: 'Voicebanks',
+        dockGallery: 'Gallery',
+        dockPower: 'Power Off',
+        powerText: 'You should try again',
+        powerChoice1: '1. Yes',
+        powerChoice2: '2. yes',
+        hint: (name) => `Place <strong>${name}.png</strong> in the same folder as index.html to display it here`,
+        voicebanks: [
+          {
+            name: '■ Hagiri Kiri (葉切きり)',
+            reading: '(はぎり きり)',
+            img: 'p3.png',
+            fallback: 'p3.png',
+            galleryIdx: 2,
+            link: 'https://xhslink.com/o/5CXQNlFsOZQ',
+            meta: [
+              'Creator / Manager: 雪狼 (Xuelang)',
+              'Type: UTAU Voicebank',
+              'Attribute: Inanimate Object Voicebank',
+              'Notes: Unofficial personal voicebank, non-commercial recommended'
+            ]
+          },
+          {
+            name: '■ Saira Kabe (彩蘿かべ)',
+            reading: '(さいら かべ)',
+            img: 'p2.pnz',
+            imgAlt: 'p2.png',
+            fallback: 'p2.pnz',
+            galleryIdx: 1,
+            link: 'https://xhslink.com/o/4lgWXfXnRWr',
+            meta: [
+              'Creator / Manager: 雪狼 (Xuelang)',
+              'Type: UTAU Voicebank',
+              'Notes: Unofficial personal voicebank, non-commercial recommended'
+            ]
+          },
+          {
+            name: '■ Yukiookami Yutsu (雪狼ユツ)',
+            reading: '(ゆきおおかみ ゆつ)',
+            img: 'p1.png',
+            fallback: 'p1.png',
+            galleryIdx: 0,
+            link: 'https://xhslink.com/o/743estLg3E',
+            meta: [
+              'Creator / Manager: 雪狼 (Xuelang)',
+              'Type: UTAU Voicebank',
+              'Attribute: Inanimate Object Voicebank',
+              'Notes: Unofficial personal voicebank, non-commercial'
+            ]
+          }
+        ]
       }
     };
 
@@ -1227,16 +1356,56 @@
     updateClock();
     setInterval(updateClock, 15000);
 
+    function renderVoicebanks() {
+      const t = I18N[currentLang];
+      const body = document.getElementById('vbBody');
+      body.innerHTML = t.voicebanks.map((vb) => {
+        const onerr = vb.imgAlt
+          ? `if(!this.dataset.tried){this.dataset.tried=1;this.src='${vb.imgAlt}';}else{this.style.display='none'; this.nextElementSibling.style.display='block';}`
+          : `this.style.display='none'; this.nextElementSibling.style.display='block';`;
+        return `
+          <article class="vb-card">
+            <div class="vb-card-head">
+              <div class="vb-name-wrap">
+                <div class="vb-name">${vb.name}</div>
+                <div class="vb-reading">${vb.reading}</div>
+              </div>
+              <div class="vb-thumb" onclick="openGalleryAd(${vb.galleryIdx})" title="${t.thumbTitle(vb.fallback)}">
+                <img src="${vb.img}" alt="${vb.name}" onerror="${onerr}" />
+                <span class="vb-thumb-fallback" style="display:none;">${vb.fallback}</span>
+              </div>
+            </div>
+            <ul class="vb-meta">
+              ${vb.meta.map((line) => `<li>${line}</li>`).join('')}
+            </ul>
+            <a class="vb-link-btn" href="${vb.link}" target="_blank" rel="noopener noreferrer">${t.introBtn}</a>
+          </article>
+        `;
+      }).join('');
+    }
+
     function enterHome(lang) {
       currentLang = I18N[lang] ? lang : 'zh';
       const t = I18N[currentLang];
       document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : currentLang === 'ja' ? 'ja' : 'en';
       document.getElementById('homeGreetingPill').textContent = t.greeting;
       document.getElementById('labelXhs').textContent = t.xhs;
+      document.getElementById('iconXhsText').textContent = t.xhsIcon;
       document.getElementById('labelVoicebank').textContent = t.voicebank;
       document.getElementById('labelGallery').textContent = t.gallery;
+      document.getElementById('vbTitle').textContent = t.vbTitle;
       document.getElementById('btnPrev').textContent = t.prev;
       document.getElementById('btnNext').textContent = t.next;
+      document.getElementById('dockLang').title = t.dockLang;
+      document.getElementById('dockVb').title = t.dockVb;
+      document.getElementById('dockGallery').title = t.dockGallery;
+      document.getElementById('dockPower').title = t.dockPower;
+      document.getElementById('dockPower').setAttribute('aria-label', t.dockPower);
+      document.getElementById('powerText').textContent = t.powerText;
+      document.getElementById('powerChoice1').textContent = t.powerChoice1;
+      document.getElementById('powerChoice2').textContent = t.powerChoice2;
+
+      renderVoicebanks();
 
       document.getElementById('stage').classList.add('is-fullscreen');
       document.getElementById('langScreen').classList.add('hidden');
@@ -1335,6 +1504,9 @@
         closeGalleryAd();
       }
     }
+
+    // Initial render
+    renderVoicebanks();
   </script>
 </body>
 </html>
